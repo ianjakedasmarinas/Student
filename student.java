@@ -1,5 +1,4 @@
 class Student {
-    
     String name;
     int age;
     String course;
@@ -29,9 +28,10 @@ class Student {
         student2.age = 21;
         student2.course = "BSCS";
 
-        // Display information
+        
         student1.displayInfo();
         student2.displayInfo();
     }
 }
+
 

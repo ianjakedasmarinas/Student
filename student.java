@@ -1,10 +1,10 @@
 class Student {
-    // Attributes
+    
     String name;
     int age;
     String course;
 
-    // Method to display student information
+    
     void displayInfo() {
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
@@ -12,18 +12,18 @@ class Student {
         System.out.println();
     }
 
-    // Main method
+   
     public static void main(String[] args) {
         System.out.println("Student Information");
-        System.out.println("-------------------");
+        System.out.println("");
 
-        // First Student object
+        
         Student student1 = new Student();
         student1.name = "Dasma";
         student1.age = 20;
         student1.course = "BSIT";
 
-        // Second Student object
+        
         Student student2 = new Student();
         student2.name = "Kirby";
         student2.age = 21;
@@ -34,3 +34,4 @@ class Student {
         student2.displayInfo();
     }
 }
+
